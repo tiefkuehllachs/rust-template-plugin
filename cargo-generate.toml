@@ -1,0 +1,6 @@
+[hooks]
+pre = ["defaults.rhai", "vst3-id.rhai"]
+
+[template]
+cargo_generate_version = ">=0.26"
+ignore = ["defaults.rhai", "vst3-id.rhai"]
